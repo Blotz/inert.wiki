@@ -1,7 +1,3 @@
-## Install
-```sh
-https://github.com/Blotz/inert#setting-up-the-bot
-```
 
 ### Author
 👤 **Blotz**

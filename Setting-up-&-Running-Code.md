@@ -1,4 +1,3 @@
-# Setting up the bot
 ## Linux
 <p>
 Downloading required libraries and cloning the github source code
